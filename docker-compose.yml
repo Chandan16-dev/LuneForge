@@ -1,0 +1,10 @@
+version: "3.3"
+services:
+  luneforge:
+    build:
+      context: .
+      dockerfile: src/app/Dockerfile
+    volumes:
+      - ./models:/app/static/models
+    ports:
+      - "5000:5000"
